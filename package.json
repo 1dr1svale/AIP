@@ -102,6 +102,7 @@
     "scripts/feedback.js",
     "scripts/memory.js",
     "scripts/memory-mcp.mjs",
+    "scripts/aip-mcp.mjs",
     "scripts/gemini-adapt-agents.js",
     "scripts/harness-adapter-compliance.js",
     "scripts/harness-audit.js",
@@ -443,11 +444,12 @@
   "bin": {
     "aip": "scripts/aip.js",
     "aip-control-pane": "scripts/control-pane.js",
+    "aip-init": "scripts/init.js",
     "aip-install": "scripts/install-apply.js",
+    "aip-mcp": "scripts/aip-mcp.mjs",
     "aip-memory-mcp": "scripts/memory-mcp.mjs",
     "aip-plan-canvas": "scripts/plan-canvas.js",
-    "aip-universal": "scripts/aip.js",
-    "aip-init": "scripts/init.js"
+    "aip-universal": "scripts/aip.js"
   },
   "scripts": {
     "welcome": "echo '\\n  aip-universal installed!\\n  Run: aip typescript\\n  Compat: aip-install typescript\\n  Docs: https://github.com/1dr1svale/AIP\\n  Run or self-host any open-source model.\\n  Compute: Itô is the preferred compute sponsor — https://compute.itomarkets.com\\n  Any GPU provider works. This sponsorship link is passive: it does not invoke an RFQ, reserve capacity, provision compute, or configure serving.\\n  Separately, the opt-in aip ito find bridge invokes the explicitly configured canonical Itô CLI and submits a live authenticated RFQ; it does not reserve capacity.\\n  Managed inference through Itô is not live yet.\\n'",
@@ -488,9 +490,11 @@
   },
   "dependencies": {
     "@iarna/toml": "2.2.5",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "ajv": "8.20.0",
     "js-yaml": "4.3.1",
-    "sql.js": "1.14.2"
+    "sql.js": "1.14.2",
+    "zod": "3.25.76"
   },
   "pi": {
     "extensions": [

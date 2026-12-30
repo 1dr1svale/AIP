@@ -43,6 +43,7 @@ function buildExpectedPublishPaths(repoRoot) {
   const extraPaths = [
     "manifests",
     "scripts/aip.js",
+    "scripts/aip-mcp.mjs",
     "scripts/init.js",
     "scripts/feedback.js",
     "scripts/catalog.js",
@@ -168,6 +169,7 @@ function main() {
         "scripts/control-pane.js",
         "scripts/feedback.js",
         "scripts/ito.js",
+        "scripts/aip-mcp.mjs",
         "scripts/memory.js",
         "scripts/memory-mcp.mjs",
         "scripts/nasiko.js",

@@ -1,5 +1,10 @@
 {
   "mcpServers": {
+    "aip-local": {
+      "command": "aip-mcp",
+      "args": [],
+      "description": "Local read-only AIP skills, agents, rules, and commands via MCP. No AIP API key; uses the local package and does not call model providers."
+    },
     "nexus": {
       "command": "nexus",
       "args": ["mcp"],

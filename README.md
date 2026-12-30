@@ -146,6 +146,36 @@ If you already layered multiple installs and things look duplicated, skip straig
 
 **Install trouble?** Open the short [install or runtime problem form](https://github.com/1dr1svale/AIP/issues/new?template=install-problem.yml), or run `aip feedback`. AIP never uploads diagnostics automatically.
 
+### Connect an AI client through local MCP
+
+When an `aip-universal` npm release containing this command is available, install it globally so `aip-mcp` is on your `PATH`:
+
+```bash
+npm install --global aip-universal
+```
+
+To use the current source checkout before that npm release, clone AIP and install its dependencies:
+
+```bash
+git clone https://github.com/1dr1svale/AIP.git
+cd AIP
+npm install
+```
+
+In the client commands below, replace `aip-mcp` with `node /absolute/path/to/AIP/scripts/aip-mcp.mjs`.
+
+Then connect it from Claude Code or OpenCode:
+
+```bash
+# Claude Code
+claude mcp add --transport stdio aip -- aip-mcp
+
+# OpenCode
+opencode mcp add aip -- aip-mcp
+```
+
+The `aip-mcp` server is local and read-only. It exposes `aip_search` and `aip_read` for AIP skills, agents, rules, and commands; it does not execute commands, edit project files, call Claude/OpenAI APIs, or require an AIP API key. Sign in to the AI client/provider as usual—the MCP server only supplies AIP content to that client. ChatGPT's custom MCP connection requires a remotely reachable HTTPS endpoint or tunnel on a supported workspace; remote hosting and OAuth are a later phase, not part of this local server.
+
 ### Claude Code details
 
 Claude Code owns these built-in commands, including their errors when a marketplace, plugin, or conflicting scope already exists. AIP cannot intercept that parser. If either native command reports an existing install or scope conflict, use the 2.2 guided setup or resolve the conflicting Claude plugin scope before retrying; do not layer a manual install on top.
