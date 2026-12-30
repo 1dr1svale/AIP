@@ -199,7 +199,7 @@ AIP has three public identifiers, and they are not interchangeable:
 
 This is intentional. Anthropic marketplace/plugin installs are keyed by a canonical plugin identifier, so AIP uses `aip@aip` to keep tool names and slash-command namespaces short enough for strict Desktop/API validators. Older posts may still show the former long marketplace identifier; treat that as a legacy alias only. Separately, the npm package stayed on `aip-universal`, so npm installs and marketplace installs intentionally use different names.
 
-npm releases are cut per version tag, not per commit, so `aip-universal` tracks releases (2.1, 2.2, ...) rather than every push to `main`. Install from git if you want the bleeding edge.
+npm releases are cut per version tag, not per commit, so `aip-universal` tracks releases (2.1, 2.2, ...) rather than every push to `master`. Install from git if you want the bleeding edge.
 
 If your local Claude setup was wiped or reset, that does not mean you need to repurchase anything. Start with `node scripts/aip.js list-installed`, then run `node scripts/aip.js doctor` and `node scripts/aip.js repair` before reinstalling. That usually restores AIP-managed files without rebuilding your setup.
 </details>
@@ -728,17 +728,17 @@ e2e-testing skill                             -> e2e-runner: critical user flow 
 
 > [!IMPORTANT]
 > **NEW IN AIP 2.1: Plan Canvas · Kimi harness · self-hosted compute on Itô GPUs.**
-> [See the full release notes →](https://github.com/1dr1svale/AIP/blob/main/docs/releases/2.1.0/release-notes.md)
+> [See the full release notes →](https://github.com/1dr1svale/AIP/blob/master/docs/releases/2.1.0/release-notes.md)
 
 ### Plan Canvas: review plans by pointing, not retyping
 
 Your agent writes a plan, then opens it in a loopback-only browser canvas. Click the part you mean, attach numbered annotations, chat from a side rail, and hit **Approve plan** or **Request changes**. The verdict maps straight onto `/plan`'s CONFIRM gate. Mermaid diagrams render live, and edits to the plan file reload the page.
 
-![Plan Canvas demo: reviewing an AIP plan in the browser, scrolling diagrams, attaching an anchored annotation, chatting with the agent, and approving the plan](https://raw.githubusercontent.com/1dr1svale/AIP/main/docs/releases/2.1.0/assets/aip-plan-canvas-demo.gif)
+![Plan Canvas demo: reviewing an AIP plan in the browser, scrolling diagrams, attaching an anchored annotation, chatting with the agent, and approving the plan](https://raw.githubusercontent.com/1dr1svale/AIP/master/docs/releases/2.1.0/assets/aip-plan-canvas-demo.gif)
 
 It's harness- and model-agnostic: a plain CLI (`aip-plan-canvas`) speaking JSON, so any agent can drive it. Try it: ask your agent to `/aip:plan` anything, then review from the page instead of the terminal.
 
-[Open the plan used in this demo →](https://github.com/1dr1svale/AIP/blob/main/docs/releases/2.1.0/plan-canvas-demo.plan.md)
+[Open the plan used in this demo →](https://github.com/1dr1svale/AIP/blob/master/docs/releases/2.1.0/plan-canvas-demo.plan.md)
 
 ### Also in 2.1
 
