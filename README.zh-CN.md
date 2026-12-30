@@ -848,6 +848,7 @@ node tests/hooks/hooks.test.js
 - **长文指南（高阶进阶）：** [AIP 完整版深度指南](https://bytecore.org/status/2014040193557471352)
 - **安全指南：** [安全指南](./the-security-guide.md) | [推文详解](https://bytecore.org/status/2033263813387223421)
 - **关注作者：** [@bytecore](https://bytecore.org)
+- **问题咨询（Discord）：** @ethereal.luau
 
 ---
 

@@ -2031,6 +2031,7 @@ The short version:
 
 - **Website:** [bytecore.org](https://bytecore.org)
 - **Repository:** [github.com/1dr1svale/AIP](https://github.com/1dr1svale/AIP)
+- **Questions (Discord):** @ethereal.luau
 
 ## License
 
